@@ -1,0 +1,24 @@
+import React from "react";
+
+const Banner = ({image, title, subtitle, link}) => {
+  return (
+    <div className="container">
+      <div className="grid grid-cols-1 md:grid-cols-2 space-y-6 md:space-y-0 py-14">
+
+        {/*Banner Image Section */}
+        <div>
+        <img src={image} alt="" />
+        </div>
+        {/*Banner text Section */}
+        <div>
+          <p className="">{title}</p>
+          <p>{subtitle}</p>
+        </div>
+
+      </div>
+    </div>)
+;
+};
+
+export default Banner;
+ 

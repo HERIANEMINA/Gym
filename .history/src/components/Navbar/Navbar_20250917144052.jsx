@@ -1,0 +1,58 @@
+import React from 'react';
+import { NavbarMenu } from '../../mockData/data';
+import { CiSearch } from "react-icons/ci";
+import { FaDumbbell } from "react-icons/fa";
+import { MdMenu } from "react-icons/md";
+import { PiShoppingCartThin } from "react-icons/pi";
+
+const Navbar = () => {
+  return (
+    <>
+    <nav>
+      <div className="container flex justify-between items-center py-4">
+        {/*logo section*/}
+        <div className="text-2xl flex items-center gap-2 font-blod uppercase">
+          <FaDumbbell/>
+          <p>Coders</p>
+          <p className="text-secondary">GYM</p> 
+        </div>
+
+        {/*Menu section*/}  
+        <div className='hidden md:block'>
+          <ul className='flex items-center gap-6 text-gray-600'>
+            {
+            NavbarMenu.map((item) => {
+              return (
+                <li key={item.id} >
+
+                  <a href={item.link} className='inline-block py-1 px-3 hover:text-primary font-semibold'>{item.title}</a>
+                </li>
+
+              )
+            })}
+
+          </ul>
+        </div>
+
+        {/*Icons section*/} 
+        <button className="text-2xl hover:bg-primary hover:text-white rounded-full p-2 duration-200">
+          <CiSearch className="" />
+        </button>
+        <button className="text-2xl hover:bg-primary hover:text-white rounded-full p-2 duration-200">
+          <PiShoppingCartThin className="" />
+        </button>
+          <button className='hover:bg-primary text-primary font-semibold hover:text-white rounded-md border-2 border-primary px-6 py-'>Login</button>
+
+        {/* Mobil Hamburger Menu section*/}
+
+      </div>
+    </nav>
+
+      {/* Mobil Hamburger Menu section*/}
+
+
+    </>
+  );
+};
+
+export default Navbar

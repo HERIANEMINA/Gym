@@ -1,0 +1,37 @@
+import React from 'react';
+import { NavbarMenu } from '../../mockData/data';
+import { CiSearch } from "react-icons/ci";
+import { FaDumbbell } from "react-icons/fa";
+import { MdMenu } from "react-icons/md";
+import { PiShoppingCartThin } from "react-icons/pi";
+
+const Navbar = () => {
+  return (
+    <>
+    <nav>
+      <div className="container">
+        {/*logo section*/}
+        <div className=''>
+          <FaDumbbell/>
+          <p>Coders</p>
+          <p>GYM</p> 
+        </div>
+
+        {/*Menu section*/}  
+
+
+        {/*Icons section*/} 
+
+        {/* Mobil Hamburger Menu section*/}
+
+      </div>
+    </nav>
+
+      {/* Mobil Hamburger Menu section*/}
+
+
+    </>
+  );
+};
+
+export default Navbar
